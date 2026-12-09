@@ -1,8 +1,9 @@
 # cursor-harness
 
 The Cursor side of the personal agent harness, next to
-[claude-code-harness](https://github.com/Screddyice/claude-code-harness) and
-[codex-harness](https://github.com/Screddyice/codex-harness). It gives every Cursor cloud agent
+[claude-code-harness](https://github.com/Screddyice/claude-code-harness),
+[codex-harness](https://github.com/Screddyice/codex-harness) and
+[devin-harness](https://github.com/Screddyice/devin-harness). It gives every Cursor cloud agent
 the same harness a Claude or Codex session gets: the global rules, `/consult`, smart-agents and
 token tracking.
 
