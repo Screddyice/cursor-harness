@@ -20,4 +20,4 @@ shellcheck -S warning scripts/*.sh
 ```
 
 Never commit secrets, tokens, account identifiers, client names or `/Users/<name>/...` paths.
-Every change goes through a pull request; CI is Crow (`.woodpecker.yaml`).
+Every change goes through a pull request; CI is GitHub Actions (`.github/workflows/ci.yml`).
