@@ -58,6 +58,8 @@ bash scripts/verify.sh
 shellcheck -S warning scripts/*.sh
 ```
 
+GitHub Actions runs both on pull requests and on pushes to `main`.
+
 ## License
 
 MIT
