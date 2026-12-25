@@ -5,7 +5,7 @@ The Cursor side of the personal agent harness, next to
 [codex-harness](https://github.com/Screddyice/codex-harness) and
 [devin-harness](https://github.com/Screddyice/devin-harness). It gives every Cursor cloud agent
 the same harness a Claude or Codex session gets: the global rules, `/consult`,
-`/plg-consult`, PLG skills, Implegence `cmem-push` checkout review with Devin only,
+`/plg-consult`, PLG skills, Implegence PLG Push checkout review with Devin only,
 smart-agents and token tracking.
 
 ## Cursor cloud environments
@@ -24,7 +24,7 @@ curl -fsSL https://raw.githubusercontent.com/Screddyice/cursor-harness/main/scri
 |---|---|
 | Harness rule: `examples/rule-header.mdc` followed by claude-code-harness's global instructions, always applied | `~/.cursor/rules/harness-global.mdc`, and `.cursor/rules/harness-global.mdc` in each checkout |
 | `/consult`, `/plg-consult`, PLG skills, and smart-agents' `operational-lessons` | `~/.cursor/skills` (plus the Claude and Codex skill folders), linked into `.cursor/skills` in each checkout |
-| Implegence `cmem-push` checkout review (Devin only) | `~/.local/share/cmem-push`, installed by claude-code-harness's `scripts/cloud-components.sh` |
+| Implegence PLG Push checkout review (Devin only) | `~/.local/share/plg-push`, installed by claude-code-harness's `scripts/cloud-components.sh` |
 | Token tracking for the Claude and Codex CLIs on the box | Token Monitor's pinned cloud collector, through claude-code-harness's `scripts/cloud-components.sh cursor` |
 
 Cursor cloud agents read rules and skills from the repository's `.cursor` folder, so the
